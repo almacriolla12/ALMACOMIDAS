@@ -29,8 +29,8 @@ body {
   min-height: 100vh;
   background-color: var(--bg-lino);
   background-image:
-    linear-gradient(rgba(248, 241, 230, 0.84), rgba(245, 235, 220, 0.88)),
-    url("logo-alma-criolla.jpg");
+    linear-gradient(rgba(248, 241, 230, 0.80), rgba(245, 235, 220, 0.84)),
+    url("https://unsplash.com/photos/WZZoAVAahT0/download?force=true&w=1920");
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
@@ -57,37 +57,39 @@ h1, h2, h3, .footer-brand {
   letter-spacing: 0.3px;
 }
 
-/* Portada usando la imagen del logo como fondo y emblema */
+/* Portada con foto de comida de fondo y logotipo fundido sin recuadro */
 .hero {
   position: relative;
   background:
-    linear-gradient(145deg, rgba(43, 20, 9, 0.84) 0%, rgba(108, 33, 8, 0.80) 60%, rgba(154, 52, 18, 0.78) 100%),
-    url("logo-alma-criolla.jpg");
+    linear-gradient(145deg, rgba(62, 22, 9, 0.84) 0%, rgba(124, 40, 12, 0.78) 60%, rgba(154, 52, 18, 0.76) 100%),
+    url("https://unsplash.com/photos/_VSDOi51-GU/download?force=true&w=1920");
   background-size: cover;
   background-position: center;
   color: #ffffff;
   text-align: center;
-  padding-top: 52px;
+  padding-top: 44px;
 }
 
 .hero-content {
-  padding-bottom: 60px;
+  padding-bottom: 58px;
 }
 
 .logo-marca {
-  max-width: 340px;
-  margin: 0 auto 18px;
-  border-radius: 16px;
-  overflow: hidden;
-  border: 2.5px solid #fde68a;
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
-  background-color: #2b1409;
+  max-width: 390px;
+  margin: 0 auto 14px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
 }
 
 .logo-marca img {
   display: block;
   width: 100%;
   height: auto;
+  mix-blend-mode: lighten;
+  -webkit-mask-image: radial-gradient(ellipse 76% 72% at 50% 50%, #000 58%, rgba(0, 0, 0, 0.55) 78%, transparent 98%);
+  mask-image: radial-gradient(ellipse 76% 72% at 50% 50%, #000 58%, rgba(0, 0, 0, 0.55) 78%, transparent 98%);
+  filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.35));
 }
 
 .hero h1 {
@@ -406,7 +408,7 @@ h1, h2, h3, .footer-brand {
 }
 
 footer {
-  background-color: var(--texto-oscuro);
+  background-color: #331508;
   color: #e6d5c1;
   text-align: center;
 }
@@ -416,12 +418,13 @@ footer {
 }
 
 .footer-logo {
-  width: 140px;
+  width: 170px;
   height: auto;
-  border-radius: 10px;
   margin: 0 auto 10px;
   display: block;
-  border: 1.5px solid rgba(253, 230, 138, 0.5);
+  mix-blend-mode: lighten;
+  -webkit-mask-image: radial-gradient(ellipse 75% 70% at 50% 50%, #000 55%, transparent 98%);
+  mask-image: radial-gradient(ellipse 75% 70% at 50% 50%, #000 55%, transparent 98%);
 }
 
 .footer-brand {
